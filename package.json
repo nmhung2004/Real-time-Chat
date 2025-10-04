@@ -1,0 +1,36 @@
+{
+  "name": "realtime-chat-app",
+  "version": "1.0.0",
+  "description": "A full-stack real-time chat application with React, Node.js, and Socket.IO",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run server",
+    "client": "cd Chat-realtime && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../Chat-realtime && npm install",
+    "build": "cd Chat-realtime && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "chat",
+    "realtime",
+    "react",
+    "nodejs",
+    "socket.io",
+    "mongodb",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/realtime-chat-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/realtime-chat-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/realtime-chat-app#readme"
+}
